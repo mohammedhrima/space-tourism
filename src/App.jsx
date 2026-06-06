@@ -1,4 +1,4 @@
-import "./global.css";
+import "./styles/global.css";
 import { h7, b } from "./components/Global";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";

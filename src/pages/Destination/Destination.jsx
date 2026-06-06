@@ -1,10 +1,10 @@
 import React from "react";
 import "./Destination.css";
 import { useState } from "react";
-import moon from "../../assets/destination/moon.svg";
-import mars from "../../assets/destination/mars.svg";
-import titan from "../../assets/destination/titan.svg";
-import europa from "../../assets/destination/europa.svg";
+import moon from "../../assets/destination/moon.webp";
+import mars from "../../assets/destination/mars.webp";
+import titan from "../../assets/destination/titan.webp";
+import europa from "../../assets/destination/europa.webp";
 
 const dests = {
     MOON: {

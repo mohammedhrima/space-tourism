@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 import "./Crew.css";
-import avatar1 from "../../assets/crew/avatar1.svg";
-import avatar2 from "../../assets/crew/avatar2.svg";
-import avatar3 from "../../assets/crew/avatar3.svg";
-import avatar4 from "../../assets/crew/avatar4.svg";
+import avatar1 from "../../assets/crew/avatar1.webp";
+import avatar2 from "../../assets/crew/avatar2.webp";
+import avatar3 from "../../assets/crew/avatar3.webp";
+import avatar4 from "../../assets/crew/avatar4.webp";
 
 const crews = [
     {

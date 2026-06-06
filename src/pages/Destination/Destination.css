@@ -17,7 +17,7 @@ h4 {
 /*above 992px*/
 @media only screen and (min-width: 992px) {
   .dest {
-    background: url("../../assets/destination/bg1.svg") center/cover no-repeat;
+    background: url("../../assets/destination/bg1.webp") center/cover no-repeat;
   }
   .names {
     display: flex;
@@ -74,7 +74,7 @@ h4 {
 /*less than 992px*/
 @media only screen and (max-width: 992px) {
   .dest {
-    background: url("../../assets/destination/bg2.svg") center/cover no-repeat;
+    background: url("../../assets/destination/bg2.webp") center/cover no-repeat;
     display: flex;
     flex-direction: column;
     align-items: center;

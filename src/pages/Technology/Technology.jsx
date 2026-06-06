@@ -1,14 +1,14 @@
 import React, { useState } from "react";
 import "./Technology.css";
-import avatar11 from "../../assets/technology/space-launch1.svg";
-import avatar12 from "../../assets/technology/space-launch2.svg";
-import avatar13 from "../../assets/technology/space-launch3.svg";
-import avatar21 from "../../assets/technology/space-port1.svg";
-import avatar22 from "../../assets/technology/space-port2.svg";
-import avatar23 from "../../assets/technology/space-port3.svg";
-import avatar31 from "../../assets/technology/space-capsule1.svg";
-import avatar32 from "../../assets/technology/space-capsule2.svg";
-import avatar33 from "../../assets/technology/space-capsule3.svg";
+import avatar11 from "../../assets/technology/space-launch1.webp";
+import avatar12 from "../../assets/technology/space-launch2.webp";
+import avatar13 from "../../assets/technology/space-launch3.webp";
+import avatar21 from "../../assets/technology/space-port1.webp";
+import avatar22 from "../../assets/technology/space-port2.webp";
+import avatar23 from "../../assets/technology/space-port3.webp";
+import avatar31 from "../../assets/technology/space-capsule1.webp";
+import avatar32 from "../../assets/technology/space-capsule2.webp";
+import avatar33 from "../../assets/technology/space-capsule3.webp";
 
 const crews = [
     {
